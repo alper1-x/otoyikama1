@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace otoyıkama1
 {
-    public partial class Form1 : Form
+    public partial class FormAnaMenu : Form
     {
-        public Form1()
+        public FormAnaMenu()
         {
             InitializeComponent();
         }
